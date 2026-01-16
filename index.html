@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>My Website</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+  <img src="img/profile.png" alt="Logo">
+</div>
+  <ul class="menu">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Our Profile</a></li>
+    <li><a href="#">Portfolio</a></li>
+    <li><a href="#">Message Us</a></li>
+  </ul>
+</nav>
+
+<hr>
+
+<!-- HEADER -->
+<section class="welcome">
+  <h2>Hi Vita, Welcome To Website</h2>
+  <p>Ini adalah website latihan pertama</p>
+</section>
+
+<hr>
+
+<!-- HEADQUARTER -->
+<section class="hq">
+  <h3>Our Headquarter</h3>
+  <div class="hq-container">
+    <div class="hq-item">
+      <div class="circle"></div>
+      <p>Jakarta</p>
+    </div>
+    <div class="hq-item">
+      <div class="circle"></div>
+      <p>Bandung</p>
+    </div>
+    <div class="hq-item">
+      <div class="circle"></div>
+      <p>Surabaya</p>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- MESSAGE US -->
+<section class="message">
+  <h3>Message Us</h3>
+
+  <div class="message-container">
+    <!-- FORM -->
+    <form id="messageForm">
+      <label>Nama</label>
+      <input type="text" id="name">
+
+      <label>Tanggal Lahir</label>
+      <input type="date" id="birth">
+
+      <label>Jenis Kelamin</label>
+      <div class="radio">
+        <input type="radio" name="gender" value="Laki-Laki"> Laki-Laki
+        <input type="radio" name="gender" value="Perempuan"> Perempuan
+      </div>
+
+      <label>Pesan</label>
+      <textarea id="messageText"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <!-- OUTPUT -->
+    <div class="output" id="result">
+      Current time :
+    </div>
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

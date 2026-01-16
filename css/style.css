@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: black;
+  border: 1px solid black;
+  padding: 5px 10px;
+}
+
+/* SECTION */
+section {
+  padding: 20px;
+}
+
+/* HEADQUARTER */
+.hq-container {
+  display: flex;
+  gap: 40px;
+  margin-top: 15px;
+}
+
+.hq-item {
+  text-align: center;
+}
+
+.circle {
+  width: 100px;
+  height: 100px;
+  border: 2px solid black;
+  border-radius: 50%;
+  margin-bottom: 5px;
+}
+
+/* MESSAGE */
+.message-container {
+  display: flex;
+  gap: 30px;
+}
+
+form {
+  width: 300px;
+}
+
+input, textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 5px;
+}
+
+.radio {
+  margin-bottom: 10px;
+
+}
+
+button {
+  width: 100%;
+  padding: 8px;
+}
+
+.output {
+  width: 300px;
+  border: 1px solid black;
+  padding: 10px;
+}
+
+
+.logo img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%; /* biar bulat seperti foto profil */
+  object-fit: cover;
+}
